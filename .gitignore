@@ -1,0 +1,7 @@
+build/
+__pycache__/
+*.bin
+*.gen
+*.smd
+*.zip
+*.srm
